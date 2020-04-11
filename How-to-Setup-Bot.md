@@ -1,0 +1,1 @@
+You can find a detailed guide on how to setup ReplacementBot in [SETUP.MD](https://github.com/MrBartusek/ReplacementBot/blob/master/SETUP.MD)
