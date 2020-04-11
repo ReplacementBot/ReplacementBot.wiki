@@ -1,0 +1,1 @@
+You can find a detailed guide on how to contribute to ReplacementBot in [CONTRIBUTING.md](https://github.com/MrBartusek/ReplacementBot/blob/master/CONTRIBUTING.md)
