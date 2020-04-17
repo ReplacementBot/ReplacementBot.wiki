@@ -1,4 +1,4 @@
-## 🌐 Environmental Variables (required)
+## 🔑 Bot Token
 
 In order to run a bot, a bot token is required. You can acquire it form [Discord Developer Platform](https://discordapp.com/developers/applications). In your environmental variables setup:
 
@@ -6,7 +6,12 @@ In order to run a bot, a bot token is required. You can acquire it form [Discord
 
 Guide: How to setup Environmental Variables in [Windows 10](https://superuser.com/questions/949560/how-do-i-set-system-environment-variables-in-windows-10) | [MacOS](https://medium.com/@himanshuagarwal1395/setting-up-environment-variables-in-macos-sierra-f5978369b255)
 
-## 🗂️ config.json (optional)
+## 🌐 Environmental Variable Config
+If using the config file is not possible you can paste JSON intro Environmental Variables:
+
+`REPLACEMENT_BOT_CONFIG` = JSON config
+
+## 🗂️ config.json 
 Optionally you can create JSON file 'config/config.json'
 You can any values that you like if you don't put value the default value will be used.
 
