@@ -1,5 +1,3 @@
-# 🚀 Running Locally
-
 ## 🍱 Setup Discord App
 
 To run an instance of any of Discord Bots you must first create the app on [Discord Developer Portal](https://discordapp.com/developers/applications) first.<br>
