@@ -41,7 +41,7 @@ If you want to contribute, first [fork the original repository](https://help.git
 git clone https://github.com/<username>/ReplacementBot.git
 cd ReplacementBot
 ```
-Read more about contributing in [CONTRIBUTING.md](CONTRIBUTING.md)
+Read more about contributing in [How To Contribute](https://github.com/MrBartusek/ReplacementBot/wiki/👥-How-to-Contribute)
 
 ### Install Dependencies And Build Project
 
